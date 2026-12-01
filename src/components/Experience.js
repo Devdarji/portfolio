@@ -20,7 +20,81 @@ export function Experience() {
               </div>
               <div class="card-header">
                 <div class="company-info">
-                  <h3 class="job-title">Senior Software Developer</h3>
+                  <h3 class="job-title">Senior Software Engineer</h3>
+                  <h4 class="company-name">
+                    <i class="fas fa-building"></i>
+                    LOGIC PLANET PVT. LTD.
+                  </h4>
+                </div>
+                <div class="employment-period">
+                  <div class="period-info">
+                    <span class="period">Dec 2025 - Present</span>
+                    <span class="duration">Client: NEC (UK &amp; Australia)</span>
+                  </div>
+                  <div class="seniority-level senior">Senior Level</div>
+                </div>
+              </div>
+              <div class="job-description">
+                <p>
+                  Building <strong>DocDefender</strong>, an enterprise-grade document management and redaction platform
+                  used by government and enterprise customers across the UK and Australia, on a serverless AWS architecture.
+                </p>
+              </div>
+              <div class="achievements">
+                <h5><i class="fas fa-trophy"></i> Key Responsibilities &amp; Achievements:</h5>
+                <ul>
+                  <li>
+                    <i class="fas fa-file-pdf"></i>
+                    <span>Optimized PDF processing and document generation pipelines, <strong>reducing output file size by 90%+</strong> for documents exceeding 1,100 pages</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-cloud"></i>
+                    <span>Built a <strong>serverless, cloud-native architecture</strong> on AWS Lambda, API Gateway, S3, DynamoDB, SQS and CloudFormation</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-user-shield"></i>
+                    <span>Designed <strong>secure redaction workflows</strong> that remove sensitive information while preserving document integrity and compliance</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-layer-group"></i>
+                    <span>Built document processing services for <strong>PDF, DOCX, TIFF, images, spreadsheets and text</strong> in a unified workflow</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-sync-alt"></i>
+                    <span>Engineered page rotation, deletion and restructuring that keep <strong>annotations, comments and redactions aligned</strong></span>
+                  </li>
+                  <li>
+                    <i class="fas fa-lock"></i>
+                    <span>Implemented authentication and authorization with <strong>AWS Cognito and IAM</strong>; monitoring with CloudWatch</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-stack-section">
+                <h6>Technologies:</h6>
+                <div class="technologies">
+                  <span class="tech-badge primary">Python</span>
+                  <span class="tech-badge primary">AWS Lambda</span>
+                  <span class="tech-badge primary">React.js</span>
+                  <span class="tech-badge">API Gateway</span>
+                  <span class="tech-badge">DynamoDB</span>
+                  <span class="tech-badge">SQS</span>
+                  <span class="tech-badge">S3</span>
+                  <span class="tech-badge">Cognito</span>
+                  <span class="tech-badge">CloudFormation</span>
+                  <span class="tech-badge">CloudWatch</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+            </div>
+            <div class="experience-card">
+              <div class="card-header">
+                <div class="company-info">
+                  <h3 class="job-title">Senior Developer</h3>
                   <h4 class="company-name">
                     <i class="fas fa-building"></i>
                     DIGIQT TECHNOLABS PVT. LTD.
@@ -28,16 +102,16 @@ export function Experience() {
                 </div>
                 <div class="employment-period">
                   <div class="period-info">
-                    <span class="period">Feb 2022 - Present</span>
-                    <span class="duration">3+ years</span>
+                    <span class="period">Feb 2022 - Dec 2025</span>
+                    <span class="duration">Promoted from Software Engineer (Mar 2023)</span>
                   </div>
                   <div class="seniority-level senior">Senior Level</div>
                 </div>
               </div>
               <div class="job-description">
                 <p>
-                  <strong>Senior Software Developer</strong> specializing in insurance technology solutions. 
-                  Leading development of motor insurance products and claims management systems for 
+                  <strong>Senior Developer</strong> (Mar 2023 - Dec 2025), promoted from <strong>Software Engineer</strong> (Feb 2022 - Mar 2023). 
+                  Led development of motor insurance products and claims management systems for 
                   enterprise clients, with focus on scalable backend architecture and microservices.
                 </p>
               </div>
@@ -46,7 +120,7 @@ export function Experience() {
                 <ul>
                   <li>
                     <i class="fas fa-building"></i>
-                    <span><strong>Client: Zuno Insurance</strong> - Developing features and enhancements for motor insurance products</span>
+                    <span><strong>Client: Zuno General Insurance</strong> (formerly Edelweiss General Insurance) - Developing features and enhancements for motor insurance products</span>
                   </li>
                   <li>
                     <i class="fas fa-cogs"></i>

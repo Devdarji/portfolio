@@ -7,7 +7,7 @@ export function Hero() {
           <div class="hero-intro">
             <h1 class="hero-title">
               <span class="name-highlight">Devendra Darji</span>
-              <span class="role-title">Senior Backend Developer</span>
+              <span class="role-title">Senior Backend Engineer</span>
             </h1>
             
             <div class="experience-badge">
@@ -18,7 +18,7 @@ export function Hero() {
 
           <!-- Value Proposition -->
           <p class="value-description">
-            Senior Backend Engineer with 4+ years of experience in microservices and RESTful APIs. Expert in Python, Django, PostgreSQL, Redis, Docker and AWS. Built an end-to-end Claims Management System improving throughput via microservices architecture.          
+            Senior Backend Engineer with 5+ years of experience building scalable, cloud-native systems in Python. Currently building DocDefender, an enterprise document redaction platform for NEC (UK &amp; Australia) on AWS serverless. Previously architected an IRDAI-compliant insurance claims platform with 40% faster processing.
           </p>
 
           <!-- Core Skills -->
@@ -26,9 +26,10 @@ export function Hero() {
             <div class="skill-tags">
               <span class="skill-tag primary">Python/Django</span>
               <span class="skill-tag primary">PostgreSQL</span>
-              <span class="skill-tag primary">React.js</span>
+              <span class="skill-tag primary">FastAPI</span>
+              <span class="skill-tag primary">AWS Serverless</span>
+              <span class="skill-tag">Redis</span>
               <span class="skill-tag">Docker</span>
-              <span class="skill-tag">AWS Cloud</span>
               <span class="skill-tag">Microservices</span>
               <span class="skill-tag">REST APIs</span>
             </div>
@@ -62,7 +63,7 @@ export function Hero() {
             </div>
             
             <div class="profile-info">
-              <h3>Senior Backend Developer</h3>
+              <h3>Senior Backend Engineer</h3>
               <p>Building scalable systems & cloud architecture</p>
             </div>
 

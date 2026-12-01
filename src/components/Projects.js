@@ -5,13 +5,46 @@ export function Projects() {
         <div class="projects-header">
           <h2 class="section-title">Featured Projects</h2>
           <p class="section-description">
-            Production systems showcasing technical expertise and business impact
+            Production systems and open-source work showcasing technical depth and business impact
           </p>
         </div>
 
         <!-- Projects Grid -->
         <div class="projects-grid">
-          <!-- Project 1: Claim Management System -->
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-icon">
+                <i class="fas fa-file-shield"></i>
+              </div>
+              <div class="project-badge">Enterprise</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">DocDefender - Document Redaction Platform (NEC)</h3>
+              <p class="project-description">
+                Enterprise document management and redaction platform used by government and enterprise customers across the UK and Australia, built on a serverless AWS architecture.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">90%+</span>
+                  <span class="metric-label">Smaller Output Files</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">1,100+</span>
+                  <span class="metric-label">Page Documents</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-item">Python</span>
+                <span class="tech-item">AWS Lambda</span>
+                <span class="tech-item">API Gateway</span>
+                <span class="tech-item">DynamoDB</span>
+                <span class="tech-item">SQS</span>
+                <span class="tech-item">Cognito</span>
+                <span class="tech-item">React.js</span>
+              </div>
+            </div>
+          </div>
+
           <div class="project-card">
             <div class="project-image">
               <div class="project-icon">
@@ -22,36 +55,143 @@ export function Projects() {
             <div class="project-content">
               <h3 class="project-title">Insurance Claims Management Portal - Zuno</h3>
               <p class="project-description">
-                Comprehensive insurance claims management portal compliant with IRDAI regulations, serving multiple insurance partners and processing thousands of claims monthly.
+                IRDAI-compliant insurance claims management portal serving multiple insurance partners and processing thousands of claims monthly.
               </p>
               <div class="project-metrics">
                 <div class="metric">
-                  <span class="metric-value">80%</span>
+                  <span class="metric-value">40%</span>
                   <span class="metric-label">Faster Processing</span>
                 </div>
                 <div class="metric">
-                  <span class="metric-value">75%</span>
-                  <span class="metric-label">Reduced DB Load</span>
+                  <span class="metric-value">65%</span>
+                  <span class="metric-label">Lower DB Load</span>
                 </div>
               </div>
               <div class="project-tech">
                 <span class="tech-item">Django</span>
                 <span class="tech-item">DRF</span>
-                <span class="tech-item">React.js</span>
                 <span class="tech-item">PostgreSQL</span>
-                <span class="tech-item">AWS</span>
                 <span class="tech-item">Redis</span>
+                <span class="tech-item">React.js</span>
+                <span class="tech-item">AWS</span>
               </div>
               <div class="project-actions">
-                <a href="https://claims.hizuno.com/" class="project-btn primary" target="_blank" >
+                <a href="https://claims.hizuno.com/" class="project-btn primary" target="_blank" rel="noopener noreferrer">
                   <i class="fas fa-external-link-alt"></i>
-                  View Details
+                  View Live
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- Project 2: Real-time Analytics -->
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-icon data">
+                <i class="fas fa-sliders-h"></i>
+              </div>
+              <div class="project-badge">Open Source</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">pyconfig-universal</h3>
+              <p class="project-description">
+                Python configuration management library: loads ENV, YAML, JSON, TOML and INI with schema validation, type conversion, environment awareness and hot reload.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">5</span>
+                  <span class="metric-label">Config Formats</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">CI</span>
+                  <span class="metric-label">Tests + Pylint</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-item">Python</span>
+                <span class="tech-item">pytest</span>
+                <span class="tech-item">GitHub Actions</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Devdarji/pyconfig-universal" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-icon analytics">
+                <i class="fas fa-microphone-alt"></i>
+              </div>
+              <div class="project-badge">AI-Powered</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Audio-Transcription</h3>
+              <p class="project-description">
+                FastAPI service that transcribes audio locally with OpenAI Whisper, extracts formatting rules from a PDF and applies them to the transcript using Google Gemini.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">Local</span>
+                  <span class="metric-label">Whisper Transcription</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">LLM</span>
+                  <span class="metric-label">Rule-Based Formatting</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-item">FastAPI</span>
+                <span class="tech-item">Whisper</span>
+                <span class="tech-item">PyMuPDF</span>
+                <span class="tech-item">Gemini API</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Devdarji/Audio-Transcription" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-icon education">
+                <i class="fas fa-project-diagram"></i>
+              </div>
+              <div class="project-badge">Distributed Systems</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Kademlia DHT &amp; Bencode</h3>
+              <p class="project-description">
+                Python implementations of the Kademlia distributed hash table and the Bencode encoding used by the BitTorrent protocol.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">DHT</span>
+                  <span class="metric-label">Kademlia</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">P2P</span>
+                  <span class="metric-label">BitTorrent Encoding</span>
+                </div>
+              </div>
+              <div class="project-tech">
+                <span class="tech-item">Python</span>
+                <span class="tech-item">Distributed Systems</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/Devdarji/Algorithms" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+          </div>
+
           <div class="project-card">
             <div class="project-image">
               <div class="project-icon analytics">
@@ -62,7 +202,7 @@ export function Projects() {
             <div class="project-content">
               <h3 class="project-title">ChatGPT Code Generator</h3>
               <p class="project-description">
-                Web application that generates code snippets using OpenAI's GPT Model with seamless code copying functionality and enhanced user experience.
+                Django web app that generates code snippets from natural-language prompts using the OpenAI API.
               </p>
               <div class="project-metrics">
                 <div class="metric">
@@ -70,8 +210,8 @@ export function Projects() {
                   <span class="metric-label">GPT Integration</span>
                 </div>
                 <div class="metric">
-                  <span class="metric-value">Real-time</span>
-                  <span class="metric-label">Code Generation</span>
+                  <span class="metric-value">Django</span>
+                  <span class="metric-label">Web App</span>
                 </div>
               </div>
               <div class="project-tech">
@@ -79,86 +219,9 @@ export function Projects() {
                 <span class="tech-item">Python</span>
                 <span class="tech-item">OpenAI API</span>
                 <span class="tech-item">Bootstrap</span>
-                <span class="tech-item">Prisma JS</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/Devdarji/Django-ChatGPT.git" class="project-btn secondary" target="_blank" >
-                  <i class="fab fa-github"></i>
-                  Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: IMDb Web Scraper -->
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-icon data">
-                <i class="fas fa-spider"></i>
-              </div>
-              <div class="project-badge">Data Processing</div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">IMDb Web Scraper</h3>
-              <p class="project-description">
-                Advanced web scraping system for extracting movie and TV show data from IMDb.com using Python libraries for development and analysis purposes.
-              </p>
-              <div class="project-metrics">
-                <div class="metric">
-                  <span class="metric-value">IMDb</span>
-                  <span class="metric-label">Data Source</span>
-                </div>
-                <div class="metric">
-                  <span class="metric-value">Automated</span>
-                  <span class="metric-label">Data Extraction</span>
-                </div>
-              </div>
-              <div class="project-tech">
-                <span class="tech-item">Python</span>
-                <span class="tech-item">Django</span>
-                <span class="tech-item">BeautifulSoup</span>
-                <span class="tech-item">Web Scraping</span>
-              </div>
-              <div class="project-actions">
-                <a href="https://github.com/Devdarji/movie" class="project-btn secondary" target="_blank" >
-                  <i class="fab fa-github"></i>
-                  Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 4: Codexterame Educational Platform -->
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-icon education">
-                <i class="fas fa-graduation-cap"></i>
-              </div>
-              <div class="project-badge">Educational</div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">Codexterame Educational Platform</h3>
-              <p class="project-description">
-                User-friendly web application providing free PDFs, tutorials, and blog content on various topics with accessible educational resources.
-              </p>
-              <div class="project-metrics">
-                <div class="metric">
-                  <span class="metric-value">Free</span>
-                  <span class="metric-label">Educational Content</span>
-                </div>
-                <div class="metric">
-                  <span class="metric-value">Multi-topic</span>
-                  <span class="metric-label">Resource Library</span>
-                </div>
-              </div>
-              <div class="project-tech">
-                <span class="tech-item">Django</span>
-                <span class="tech-item">Python</span>
-                <span class="tech-item">HTML/CSS</span>
-                <span class="tech-item">Bootstrap</span>
-              </div>
-              <div class="project-actions">
-                <a href="#" class="project-btn secondary" target="_blank">
+                <a href="https://github.com/Devdarji/Django-ChatGPT" class="project-btn secondary" target="_blank" rel="noopener noreferrer">
                   <i class="fab fa-github"></i>
                   Code
                 </a>
