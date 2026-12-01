@@ -28,7 +28,7 @@ export function Navigation() {
             <a href="#contact" class="nav-link">Contact</a>
           </li>
           <li class="nav-item nav-resume-item">
-            <a href="/Devendra_Darji_Resume_Senior_Backend.pdf" class="nav-resume-btn" target="_blank">
+            <a href="/Devendra_Darji_Resume_Senior_Backend.pdf" class="nav-resume-btn" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-download resume-icon"></i>
               <span class="resume-text">Resume</span>
             </a>

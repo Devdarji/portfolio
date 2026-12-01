@@ -128,7 +128,7 @@ export function Contact() {
                   </div>
                 </a>
                 
-                <a href="./assets/resume.pdf" download 
+                <a href="/Devendra_Darji_Resume_Senior_Backend.pdf" target="_blank" rel="noopener noreferrer" 
                    class="profile-link-full resume-link">
                   <div class="profile-icon">
                     <i class="fas fa-file-download"></i>
