@@ -1,56 +1,27 @@
-// Import styles
-import './styles/main.css'
-
-// Import components
-import { Navigation } from './components/Navigation.js'
-import { Hero } from './components/Hero.js'
-import { About } from './components/About.js'
-import { Skills } from './components/Skills.js'
-import { Projects } from './components/Projects.js'
-import { Experience } from './components/Experience.js'
-import { Contact } from './components/Contact.js'
-import { Footer } from './components/Footer.js'
-
-// Import utilities
-import { initializeAnimations } from './utils/animations.js'
-import { initializeNavigation } from './utils/navigation.js'
-
-class Portfolio {
-  constructor() {
-    this.init()
-  }
-
-  init() {
-    this.render()
-    this.initializeFeatures()
-  }
-
-  render() {
-    const app = document.getElementById('app')
-    
-    app.innerHTML = `
-      ${Navigation()}
-      ${Hero()}
-      ${About()}
-      ${Skills()}
-      ${Projects()}
-      ${Experience()}
-      ${Contact()}
-      ${Footer()}
-    `
-  }
-
-  initializeFeatures() {
-    // Initialize all interactive features
-    initializeNavigation()
-    initializeAnimations()
-    
-    // Add loading completion
-    document.body.classList.add('loaded')
-  }
+const root = document.documentElement;
+const themeButton = document.querySelector('#theme-toggle');
+const menuButton = document.querySelector('#menu-toggle');
+const navLinks = document.querySelector('#nav-links');
+function setTheme(theme) {
+  root.dataset.theme = theme;
+  themeButton.textContent = theme === 'dark' ? '☼' : '☾';
+  themeButton.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
 }
-
-// Initialize the portfolio when DOM is loaded
-document.addEventListener('DOMContentLoaded', () => {
-  new Portfolio()
-})
+setTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+  const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  setTheme(next);
+  try { localStorage.setItem('dd-portfolio-theme', next); } catch {}
+});
+function setMenu(open) {
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.textContent = open ? '×' : '☰';
+  navLinks.classList.toggle('open', open);
+}
+menuButton.hidden = false;
+document.body.classList.add('enhanced');
+menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+navLinks.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); } });
+document.querySelector('#year').textContent = new Date().getFullYear();
