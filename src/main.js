@@ -7,12 +7,12 @@ function setTheme(theme) {
   themeButton.textContent = theme === 'dark' ? '☼' : '☾';
   themeButton.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
 }
-setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+setTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
 themeButton.hidden = false;
 themeButton.addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
   setTheme(next);
-  try { localStorage.setItem('portfolio-theme', next); } catch {}
+  try { localStorage.setItem('dd-portfolio-theme', next); } catch {}
 });
 function setMenu(open) {
   menuButton.setAttribute('aria-expanded', String(open));
